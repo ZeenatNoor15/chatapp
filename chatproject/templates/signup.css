@@ -1,0 +1,33 @@
+body {
+    background: #358597;
+    display: grid;
+    justify-content: center;
+    align-items: center;
+    height: 550px;
+}
+form {
+    background: #f4a896;
+    padding: 25px 35px;
+    border-radius: 10px;
+    width: 350px;
+    display: grid;
+    grid: column;
+    gap: 10px;
+}
+input {
+    padding: 8px;
+    border: 0.5px solid #ccc;
+    border-radius: 8px;
+    font-size: 13px;
+}
+
+button {
+    padding: 13px;
+    background: white;
+    color: black;
+    border: none;
+    border-radius: 8px;
+    font-size: large;
+    font-weight: bold;
+}
+

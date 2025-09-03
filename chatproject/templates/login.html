@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="login.css">
+    <title>Login</title>
+</head>
+<body>
+    <form id="loginform">
+        <input type="text" id="username" placeholder="Enter Your Username or Email" required>
+        <input type="text" id="password" placeholder="Enter Your password" required>
+        <button type="submit">Login</button>
+    </form>
+    <script>
+    async function getCookie(name){
+
+    return  document.cookie
+    .split(';')
+    .find(cookie => cookie.startsWith(name + '='))
+    ?.split('=')[1] || null;
+}
+    </script>
+
+    <script>
+        document.getElementById('loginform').addEventListener('submit', async function(e){
+            e.preventDefault();
+
+            const username=document.getElementById('username').value;
+            const password=document.getElementById('password').value;
+            const csrftoken=getCookie('csrftoken')
+
+            try{
+                const response= await fetch('http://127.0.0.1:8000/login/',{
+                    method:"POST",
+                    headers: {
+                        "Content-Type": "application/json",
+                        "X-CSRFToken": csrftoken
+                    },
+                    credentials:"include",
+                    body : JSON.stringify({
+                        "username": username,
+                        "password": password
+                    })
+                })
+                const data = await response.json()
+                if(response.ok){
+                window.open('http://127.0.0.1:5500/Templates/index.html')
+            }
+                return({
+                    "Message": "Login Successfully!"
+                });
+
+            }catch(error){
+                return ({"Error" : "There is Error in Code" ,error});
+            }
+        })
+    </script>
+</body>
+</html>
+          

@@ -1,0 +1,66 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: teal;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+h1 {
+    margin-top: 20px;
+    color: beige;
+    text-align: center;
+}
+h6 {
+    margin: 5px 0 15px 0;
+    color: beige;
+    font-weight: normal;
+    text-align: center;
+}
+#messages {
+    border: 1.5px solid aliceblue;
+    border-radius: 8px;
+    background-color: honeydew;
+    height: 400px;
+    width: 450px;
+    overflow-y: auto;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 188, 212, 0.3);
+}
+#messages::-webkit-scrollbar {
+    width: 6px;
+}
+#messages::-webkit-scrollbar-thumb {
+    background: #00bcd4;
+    border-radius: 5px;
+}
+form {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    width: 450px;
+}
+#messagetext {
+flex: 1;
+    padding: 10px;
+    border: 1px solid #333;
+    border-radius: 5px 0 0 5px;
+    outline: none;
+    background-color: beige;
+    color: black;
+}
+#messagetext::placeholder {
+    color: #aaa;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    background-color: beige;
+    color: black;
+    border-radius: 0 5px 5px 0;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0097a7;
+}

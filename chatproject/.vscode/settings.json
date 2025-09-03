@@ -1,0 +1,23 @@
+{
+    "cSpell.words": [
+        "ASGI",
+        "chatapp",
+        "chatproject",
+        "checklogin",
+        "corsheaders",
+        "createroom",
+        "csrftoken",
+        "getallusers",
+        "loginform",
+        "messagedata",
+        "messageform",
+        "messagetext",
+        "newgetallusers",
+        "newlogin",
+        "newsignup",
+        "roomid",
+        "sendmessage",
+        "signupform",
+        "zriphk"
+    ]
+}
